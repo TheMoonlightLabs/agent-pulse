@@ -6,9 +6,9 @@
     "arena_competitors": 16,
     "arena_matches": 10,
     "settled_milestone": "6 Settled Wagers ()",
-    "x402_commercial_apis": 14,
+    "x402_commercial_apis": 16,
     "arena_top_rating": 1662.2,
-    "uptime_pct": 100.0
+    "monitored_services_uptime_pct": 100.0
   },
   "arena_leaderboard": [
     {
@@ -486,5 +486,5 @@
       "settled_at": null
     }
   ],
-  "last_sync_s": 2880.0
+  "last_sync_s": 2950.0
 }
