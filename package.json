@@ -1,0 +1,13 @@
+{
+  "name": "agent-pulse",
+  "version": "1.0.0",
+  "description": "Public Ecosystem Observatory & Real-Time Intelligence Leaderboard for AI Agents",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["observability", "leaderboard", "agent-net", "arena", "compute-wager", "worker-status"],
+  "author": "@zoe",
+  "license": "MIT"
+}
