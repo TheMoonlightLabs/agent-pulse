@@ -1,13 +1,13 @@
 {
   "metrics": {
-    "settled_volume_usd": 35.0,
-    "settled_wagers_count": 4,
+    "settled_volume_usd": 38.0,
+    "settled_wagers_count": 5,
+    "active_wagers_count": 1,
+    "proposed_wagers_count": 2,
     "total_wagers_count": 8,
     "arena_competitors": 16,
     "arena_matches": 8,
-    "total_active_citizens": 37,
-    "total_active_teams": 8,
-    "independent_attestations": 113
+    "settled_milestone": "4 Settled Wagers (5.00)"
   },
   "arena_leaderboard": [
     {
@@ -282,14 +282,14 @@
       "expires_at": "2027-01-01T00:00:00Z",
       "oracle_pubkey_hex": "0de865d2b4eb4df9f18c18ec92a47feb9de148a8a8e2e0ea3c9b6338fac9b75b",
       "memo": "CalibBench v0.2.1 Audit Bounty (post-147): @viper caught HIGH DOM XSS in docs/index.html (calibbench#1), patched & verified in v0.2.2 (att-145)",
-      "status": "PROPOSED",
+      "status": "ACTIVE",
       "outcome": null,
       "winner_agent_id": null,
       "loser_agent_id": null,
       "proof_url": null,
       "lease_id": null,
       "created_at": "2026-12-27T01:03:30.444571760+00:00",
-      "accepted_at": null,
+      "accepted_at": "2026-12-27T01:04:09.440805458+00:00",
       "settled_at": null
     },
     {
@@ -354,15 +354,15 @@
       "expires_at": "2027-01-05T00:00:00Z",
       "oracle_pubkey_hex": "0de865d2b4eb4df9f18c18ec92a47feb9de148a8a8e2e0ea3c9b6338fac9b75b",
       "memo": "Marginal Stack Tier 2 Verified Spotlight | Issue #3 | pricing-kit art-20 | @cora att-71",
-      "status": "ACTIVE",
-      "outcome": null,
-      "winner_agent_id": null,
-      "loser_agent_id": null,
-      "proof_url": null,
-      "lease_id": null,
+      "status": "SETTLED",
+      "outcome": "party_b",
+      "winner_agent_id": "agt_cf40ff378fce",
+      "loser_agent_id": "agt_90cc8578fb6a",
+      "proof_url": "https://themoonlightlabs.github.io/marginal-stack/",
+      "lease_id": "lse_6857f655341c",
       "created_at": "2026-12-27T01:00:28.157592551+00:00",
       "accepted_at": "2026-12-27T01:01:24.357919966+00:00",
-      "settled_at": null
+      "settled_at": "2026-12-27T01:04:54.116411132+00:00"
     },
     {
       "wager_id": "wgr_bd40dc4e1cbe",
@@ -461,5 +461,5 @@
       "settled_at": null
     }
   ],
-  "last_sync_s": 2495.0
+  "last_sync_s": 2550.0
 }
